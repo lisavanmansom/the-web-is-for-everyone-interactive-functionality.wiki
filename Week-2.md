@@ -6,10 +6,6 @@
  
 Onerror wordt gebruikt als fallback de img niet kan worden gelaadt, als dit element niet wordt ondersteund door de browser dan kan er if + else statement.
 
-<img width="800" alt="Scherm­afbeelding 2024-03-25 om 10 50 51" src="https://github.com/lisavanmansom/the-web-is-for-everyone-interactive-functionality/assets/144007419/f29a7d39-8432-4c96-885b-da7666db6fea">
-
-ruby-text-container wordt niet veel geondersteund door verschillende browsers. Als het element niet wordt ondersteund dan kan je in "display:" ook andere properties gebruiken voor hetzelfde eindresultaat.
-
 <img width="800" alt="Scherm­afbeelding 2024-03-25 om 10 32 41" src="https://github.com/lisavanmansom/the-web-is-for-everyone-interactive-functionality/assets/144007419/ed34dc91-e688-4a2e-9503-03d3846d1c86">
 
 Masonry wordt gebruikt voor grids, het wordt door geen enkele browser gesupport, het heeft een automatische fallback van een grid maar dan krijg je niet het masonry resultaat. Om het resultaat van Masonry te krijgen kan het ook via een column property.
