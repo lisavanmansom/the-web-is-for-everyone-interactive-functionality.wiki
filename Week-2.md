@@ -17,3 +17,20 @@ Text decoration wordt gedeeld gesupport door browsers wat opmerkelijk is, om het
 <img width="800" alt="Scherm­afbeelding 2024-03-25 om 10 40 37" src="https://github.com/lisavanmansom/the-web-is-for-everyone-interactive-functionality/assets/144007419/34a49d43-1b52-4e38-84aa-ed259e20bf43">
 
 Scrollbar wordt ook gedeeld gesupport door browsers, vaak krijg je de scrollbar die de browser meegeeft en kan je het zelf via css later aanpassen.
+
+# Dinsdag 26 maart
+## Bouwen
+### Progressive enhancement root
+
+In mijn root heb ik mijn gradients in oklch gezet, omdat het niet door elke browser wordt gesupport heb ik @supports gebruikt, hierdoor als het niet wordt gesupport gaat die naar de fallback die in de root staat zodat er wel nog een gradient staat en niet een wit scherm.
+
+```
+@supports ( background: linear-gradient(in oklch, red 0 0) ) {
+  :root {
+    --gr-method: linear-gradient(0deg in oklch, rgba(27, 18, 69, 1) 0%, rgba(62, 17, 125, 1) 100%);
+    --gr-statistics: linear-gradient(0deg in oklch, rgba(27,112,112,1) 0%, rgba(33,155,155,1) 100%);
+    --gr-testing: linear-gradient(0deg in oklch, rgba(27,61,112,1) 0%, rgba(33,89,155,1) 100%);
+    --gr-profile: linear-gradient(0deg in oklch, rgba(180,87,81,1) 0%, rgba(240,119,93,1) 100%);  
+  }
+}
+```
