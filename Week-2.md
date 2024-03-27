@@ -2,6 +2,8 @@
 ## Analyseren
 ### Can I use
 
+Op maandag ben ik gestart met HTML- en CSS-element te checken in "can I use" om te kijken welke elementen worden gesupport door welke browser. Bij elke element dat ik heb gecheckt heb ik een mogelijke oplossing of een ander element gezocht die beter gesupport wordt door browsers.
+
 <img width="800" alt="Scherm­afbeelding 2024-03-25 om 10 23 45" src="https://github.com/lisavanmansom/the-web-is-for-everyone-interactive-functionality/assets/144007419/c4b99542-1bfa-4c2e-9dfe-cfe4bfe59285">
  
 Onerror wordt gebruikt als fallback de img niet kan worden gelaadt, als dit element niet wordt ondersteund door de browser dan kan er if + else statement.
