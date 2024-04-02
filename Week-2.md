@@ -37,8 +37,7 @@ In mijn root heb ik mijn gradients in oklch gezet, omdat het niet door elke brow
 }
 ```
 
-### Vrijdag 29 maart
-
+# Vrijdag 29 maart
 ## Bouwen
 
 Op vrijdag heb ik het ontwerp aangepast. Ik heb de achtergrond een dynamischere gradient gegeven en ik heb het kleuren pallet rustiger gemaakt. Verder heb ik ook de "All stories" section aangepast, op dit moment worden de stories zichtbaar door te hoveren ik wil het ook nog via klikken zichtbaar maken.
