@@ -5,7 +5,7 @@ De geliked playlist moet worden gehighlighten in design. Verder laten zien hoeve
 
 ## Persoonlijke feedback
 
-Leuk, lekker dynamisch door de background gradient, strak , ja helemaal prim, kan niet anders zeggen.
+Leuk, lekker dynamisch door de background gradient, strak, kan niks anders zeggen.
 
 ## Volgende sprint
 
